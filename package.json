@@ -1,0 +1,19 @@
+{
+  "name": "astra-graphics-engine",
+  "version": "1.0.0",
+  "description": "ASTRA GRAPHICS ENGINE — Mobile-first Three.js WebGPU / WebGL 2 modular 3D engine optimized for iPhone.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "build": "vite build",
+    "build:single": "SINGLE_FILE=1 vite build --outDir dist-single",
+    "preview": "vite preview --port 4173"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
